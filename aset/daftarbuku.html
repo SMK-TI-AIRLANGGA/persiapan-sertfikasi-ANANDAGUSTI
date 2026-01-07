@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Daftar Buku</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<script>
+    if (!localStorage.getItem("loggedInUser")) {
+    window.location.href = "../login.html";
+}
+</script>
+
+<nav class="nav">
+    <a href="index.html">Beranda</a>
+    <a href="daftarbuku.html">Daftar Buku</a>
+    <button onclick="logout()">Logout</button>
+</nav>
+
+<h2>Daftar Buku</h2>
+
+<table>
+    <tr>
+        <th>Judul Buku</th>
+        <th>Status</th>
+        <th>Aksi</th>
+    </tr>
+    <tr>
+        <td>Buku Pemrograman</td>
+        <td id="status1">Tersedia</td>
+        <td><button onclick="toggleStatus('status1', this)">Pinjam</button></td>
+    </tr>
+    <tr>
+        <td>Buku Basis Data</td>
+        <td id="status2">Tersedia</td>
+        <td><button onclick="toggleStatus('status2', this)">Pinjam</button></td>
+    </tr>
+    <tr>
+        <td>Buku Komik</td>
+        <td id="status3">Tersedia</td>
+        <td><button onclick="toggleStatus('status3', this)">Pinjam</button></td>
+    </tr>
+    <tr>
+        <td>Buku Kesehatan</td>
+        <td id="status4">Tersedia</td>
+        <td><button onclick="toggleStatus('status4', this)">Pinjam</button></td>
+    </tr>
+    <tr>
+        <td>Buku Kitab</td>
+        <td id="status5">Tersedia</td>
+        <td><button onclick="toggleStatus('status5', this)">Pinjam</button></td>
+    </tr>
+    <tr>
+        <td>Buku Resep Makanan</td>
+        <td id="status6">Tersedia</td>
+        <td><button onclick="toggleStatus('status6', this)">Pinjam</button></td>
+    </tr>
+</table>
+
+<script>
+    function toggleStatus(statusId, button) {
+        const status = document.getElementById(statusId);
+
+        if (status.textContent === "Tersedia") {
+            status.textContent = "Dipinjam";
+            button.textContent = "Kembalikan";
+        } else {
+            status.textContent = "Tersedia";
+            button.textContent = "Pinjam";
+        }
+    }
+
+    function logout() {
+        localStorage.removeItem("loggedInUser");
+        window.location.href = "../login.html";
+    }
+    
+</script>
+
+</body>
+</html>

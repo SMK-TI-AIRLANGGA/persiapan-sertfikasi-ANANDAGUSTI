@@ -1,0 +1,46 @@
+body {
+    font-family: Arial, sans-serif;
+    background: rgb(238, 237, 237);
+    color: black;
+    margin: 20px;
+}
+
+input, button {
+    padding: 5px;
+    margin: 5px 0;
+    border: 1px solid black;
+    background: rgb(255, 255, 255);
+    color: black;
+}
+
+button {
+    cursor: pointer;
+}
+
+nav {
+    background-color: rgb(215, 210, 210);
+    border-radius: 40px;
+    padding: 10px;
+}
+nav a {
+    margin: 20px;
+    color: black;
+    text-decoration: none;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 15px;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 8px;
+    text-align: left;
+}
+
+.error {
+    color: black;
+    font-weight: bold;
+}

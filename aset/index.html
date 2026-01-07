@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<script>
+    if (!localStorage.getItem("loggedInUser")) {
+        window.location.href = "../login.html";
+    }
+</script>
+
+<nav class="nav">
+    <a href="index.html">Beranda</a>
+    <a href="daftarbuku.html">Daftar Buku</a>
+    <button onclick="logout()">Logout</button>
+</nav>
+
+<h2>Dashboard Perpustakaan</h2>
+<p>Selamat datang di sistem perpustakaan sederhana.</p>
+
+<script>
+    function logout() {
+        localStorage.removeItem("loggedInUser");
+        window.location.href = "../login.html";
+    }
+</script>
+
+</body>
+</html>
